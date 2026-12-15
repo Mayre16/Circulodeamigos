@@ -1,5 +1,6 @@
 export const CMS_EDIT_ORIGINS = [
   "http://localhost:3400",
+  "https://cms.acropolis.org.do",
   "https://editor.acropolis.adesa.com.do",
 ];
 
@@ -34,7 +35,7 @@ export function resolveEditorParentOrigin(): string | null {
   if (window.location.hostname === "localhost") {
     return "http://localhost:3400";
   }
-  return "https://editor.acropolis.adesa.com.do";
+  return "https://cms.acropolis.org.do";
 }
 
 export function postToEditor(msg: CmsEditMessage) {
